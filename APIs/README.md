@@ -1,7 +1,27 @@
-# APIs and Libraries Used
+# APIs Developed and Used
 
-RSMS is a client-side web app. It has no custom backend REST API in this version;
-it uses the following libraries and browser APIs.
+FreshMart RSMS is a client-side web app (no server). The team **developed an internal JavaScript API**
+and the app also **uses** several libraries and browser APIs.
+
+## 1. API developed: `window.rsmsDB` (file: `database.js`)
+
+`rsmsDB` is the data and business-logic layer of the system. The screens in `app.js` never touch
+stored data directly; they call these methods. It has about 90 methods in 10 groups.
+Full list: [rsmsDB_API_reference.md](rsmsDB_API_reference.md) · Examples: [api_usage_examples.js](api_usage_examples.js)
+
+| Group | Example methods |
+| --- | --- |
+| Users and login | `login()`, `addUser()`, `registerUser()`, `changePassword()`, `updateUserRole()` |
+| Products | `getProducts()`, `searchProducts()`, `getProductByBarcode()`, `addProduct()`, `updateProduct()` |
+| Stock | `adjustStock()`, `getLowStockProducts()`, `getExpiringProducts()`, `applyStockCount()` |
+| Billing and sales | `calculateBill()`, `processSale()`, `returnItems()`, `voidSale()`, `holdBill()` |
+| Customers | `getCustomers()`, `addCustomer()`, `receiveCustomerPayment()` |
+| Suppliers and purchases | `addSupplier()`, `receiveStock()`, `createPurchaseOrder()`, `receivePurchaseOrder()` |
+| Reports | `getSalesReport()` |
+| Backup | `exportBackup()`, `importBackup()`, `autoBackupIfDue()`, `restoreAutoBackup()` |
+| Settings and audit | `getSettings()`, `updateSettings()`, `getActivityLog()` |
+
+## 2. APIs and libraries used
 
 | API / Library | Purpose |
 | --- | --- |
@@ -13,6 +33,6 @@ it uses the following libraries and browser APIs.
 | WhatsApp click-to-chat link (wa.me) | Shares the bill with the customer |
 | Playwright | Automated browser testing of the final website (26 test cases) |
 
-## Planned for Production Version
+## 3. Planned for the production version
 A REST API (Python Django/Flask + MySQL) for products, inventory, sales and reports,
 as described in the project report (Planning and Deployment phases).
