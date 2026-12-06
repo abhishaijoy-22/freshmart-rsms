@@ -1,5 +1,4 @@
 # Retail Store Management System (FreshMart RSMS)
--------------------------------------------------
 
 Software Engineering – Project Based Learning (PBL)
 B.Tech CSE (II Year, I Sem) · CSE-09, Batch-02 (Team 02)
@@ -8,8 +7,6 @@ Vasireddy Venkatadri International Technological University (VVITU), Guntur
 **Live website:** https://abhishaijoy-22.github.io/freshmart-rsms/
 
 ## Team
---------
---------------------------------------------------
 | Reg. No        | Name  			                   |
 | ---------------| ------------------------------|
 | 2025DCSBT10661 | M. Srija 			               |
@@ -17,7 +14,6 @@ Vasireddy Venkatadri International Technological University (VVITU), Guntur
 | 2025DCSBT10664 | M. Naga Manoj 		             |
 | 2025DCSBT10665 | M. Bunny 			               |
 | 2025DCSBT10666 | M. Vihari 			               |
---------------------------------------------------
 
 **Guide:** Dr. A. Srinivasarao, Professor, Course Instructor
 
@@ -31,27 +27,22 @@ sees only the pages for their role.
 Suppliers & Purchases · Reports (PDF/CSV) · Day-end closing · Dark mode & offline use
 
 ## Repository Contents
------------------------
-
--------------------------------------------------------------------------------------------------------
-| Folder / File   				                       | Description 					                               |
-|------------------------------------------------|-----------------------------------------------------|
-| `Report/`      				                         | PBL project documentation (report)                  |
-| `Presentation/` 				                       | Project presentation (PPT) 			                   |
-| `APIs/`         				                       | APIs / libraries / browser APIs used in the project |
-| Source code (website files in this repository) | HTML, CSS and JavaScript of the working website     |
---------------------------------------------------------------------------------------------------------
+| Folder / File | Description |
+| --- | --- |
+| `Report/` | PBL project documentation (report) |
+| `Presentation/` | Project presentation (PPT) |
+| `Source_Code/` | Key source code snippets with explanations (billing, stock update, login, alerts, offline) |
+| `APIs/` | Internal API `rsmsDB` (developed) and libraries / browser APIs (used) |
+| `index.html`, `app.js`, `database.js`, `*.css`, `sw.js` | Complete source code of the working website |
+| `tests/` | Playwright browser tests (26 test cases) |
 
 ## Tech Stack
---------------
 HTML, CSS, JavaScript · Browser storage (localStorage) with JSON backup ·
 jsPDF (PDF reports) · qrcode-generator (UPI QR) · Service Worker + Web App Manifest (offline) ·
 Playwright (testing) · Git / GitHub Pages (hosting)
 
 ## SDLC Phases Covered
------------------------
 Communication → Planning → Modeling & Design → Construction → Testing (26/26 test cases passed) → Deployment
 
 ## Use of AI
--------------
 AI tools were used to help generate code snippets, improve the implementation and organise this repository.
